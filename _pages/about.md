@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a researcher at the University of Pennsylvania, working with Professors Chris Callison-Burch and Mark Yatskar. Previously, I worked with Professor Li Shen and received my M.S.E. in Data Science and B.S.E. in Networked and Social Systems from Penn.
+I am a researcher at the University of Pennsylvania, working with Professors Mark Yatskar and Chris Callison-Burch. Previously, I worked with Professor Li Shen and received my M.S.E. in Data Science and B.S.E. in Networked and Social Systems from Penn.
 
 Experts are increasingly using language models for high-impact applications including drug development, multi-step medical care, and scientific research. While models today are trained for these domains, they often fail to utilize the knowledge that they've encoded. This gap in utilization is widest in expert work, where knowledge is complex and sparse at the frontier. My broad aim is to **(1) evaluate knowledge utilization in expert settings**, and **(2) improve utilization through synthetic data**.
 
