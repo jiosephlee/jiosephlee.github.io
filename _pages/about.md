@@ -28,11 +28,11 @@ latest_posts:
 
 I am a researcher at the University of Pennsylvania, working with Professors Mark Yatskar and Chris Callison-Burch. Previously, I worked with Professor Li Shen and received my M.S.E. in Data Science and B.S.E. in Networked and Social Systems from Penn.
 
-Experts are increasingly using language models for high-impact applications including drug development, multi-step medical care, and scientific research. While models today are trained for these domains, they often fail to utilize the knowledge that they've encoded. This gap in utilization is widest in expert work, where knowledge is complex and sparse at the frontier. My broad aim is to **(1) evaluate knowledge utilization in expert settings**, and **(2) improve utilization through synthetic data**.
+Experts are increasingly using language models for high-impact applications including drug development, multi-step medical care, and scientific research. Models often fail to utilize knowledge they've encoded, and this gap in utilization is widest in expert work, where knowledge is complex and sparse at the frontier. My broad aim is to **(1) evaluate knowledge utilization in expert settings**, and **(2) improve utilization through synthetic data**.
 
 #### How can we evaluate knowledge utilization?
 
-Knowledge evaluations are usually output-oriented: open-ended benchmarks score model outputs against a rubric and closed ones like GPQA score correctness. This conflates core processes involved in utilizing knowledge such as _recall, integrative reasoning, and synthesis_. Transparency about when they fail would guide how practitioners interact with the model and developers train it, motivating me to evaluate process-first:
+Knowledge evaluations are usually model output-oriented, conflating core processes involved in utilizing knowledge such as _recall, integrative reasoning, and synthesis_. Transparency about when they fail would guide how practitioners interact with the model and developers train it, motivating me to evaluate process-first:
 
 - **Can LMs recall a fact when context hints at its relevance?** Recall is the first step in using knowledge, but it's not often clear what to recall in real work. I want to benchmark recall in realistic scenarios, where _relevance is implicit_.
 - **Do LMs know how knowledge interrelates?** These relations are core to integrative reasoning, where the model contextualizes and combines knowledge. Does a model with a better grasp of a field search that field's literature better, or perform better on QA for that field?
