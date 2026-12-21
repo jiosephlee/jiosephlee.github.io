@@ -34,17 +34,12 @@ Experts are increasingly using language models for high-impact applications incl
 
 Knowledge evaluations are usually model output-oriented, conflating core processes involved in utilizing knowledge such as _recall, integrative reasoning, and synthesis_. Transparency about when such processes fail would guide how practitioners interact with the model and developers train it, which motivates me to evaluate process-first:
 
-- **Can LMs recall a fact when context hints at its relevance?** Recall is the first step in using knowledge, but it's not often clear what to recall in real work. I want to benchmark recall in realistic scenarios, where _relevance is implicit_.
-- **Do LMs know how knowledge interrelates?** These relations are core to integrative reasoning, where the model contextualizes and combines knowledge. Does a model with a better grasp of a field search that field's literature better, or perform better on QA for that field?
-- **What influences output homogeneity during synthesis?** Synthesis builds on existing knowledge to create something new. I want to investigate whether output homogeneity arises upstream, when the model recalls knowledge to build on, or downstream, when it reasons over that knowledge.
+- **Can LMs recall a fact when context hints at its relevance?** Recall is the first step in using knowledge, but it's not often clear what to recall in realistic work scenarios, where _relevance is implicit_.
+- **Do LMs know how knowledge interrelates?** These relations are core to integrative reasoning, where the model contextualizes and combines knowledge.
+- **What influences output homogeneity during synthesis?** Synthesis builds on existing knowledge to create something new. It's unclear whether output homogeneity arises upstream, when the model recalls knowledge to build on, or downstream, when it reasons over that knowledge.
 
 #### How can we improve knowledge utilization?
 
 A model's utilization of its knowledge likely depends on how it was seen during training. Thus, I want to understand how training data shapes knowledge, and use those insights to build synthetic data.
 
 - **Understanding how data shapes knowledge.** Beyond frequency, we know little about how pre-training data determines what a model learns. A fundamental question is overlooked: _how should knowledge be represented in text?_ While this probably matters little for frequent knowledge, it may matter a great deal if it's new or in the long-tail.
-- **Improving utilization of conflicting knowledge.** When a model's parametric knowledge conflicts with itself or retrieved input, the problem is usually framed as deciding which is true. This framing is not always appropriate for science, where knowledge remains in tension. Here, _models may need to be pluralistic_: state the consensus if it exists, include contrary findings, and explain what remains unresolved.
-
-#### Past work
-
-My questions about knowledge grew from researching NLP in biomedicine. When I used LMs' priors in feature engineering, I saw how useful their knowledge is. When I built a hospital-task benchmark, I also saw their limits: some knowledge is tacit or rarely written down and must be taught. I built a system that retrieves experiments like a chemist, by molecule, condition, and result. It made our LM-based system SOTA, but left me curious how LMs were using the evidence. Analyzing individual RAG failures, I identified new failures which taught me the value of granular evaluation.
