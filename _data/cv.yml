@@ -1,0 +1,98 @@
+cv:
+  name: Joseph Lee
+  label: Researcher, University of Pennsylvania
+  location: Philadelphia, PA
+  image: ""
+
+  sections:
+    Experience:
+      - company: University of Pennsylvania
+        position: "Research Assistant (Advisor: Prof. Chris Callison-Burch)"
+        start_date: 2026-08
+        highlights:
+          - "**How Data Representation Shapes Knowledge Acquisition:** Designing a testbed to study how text influences knowledge acquisition, revealing that connectedness of knowledge in text affects how models remember knowledge."
+          - "**Retrieval for Scientific Claims:** Built an adaptive retrieval system that decomposes claims into targeted queries grounded in a metadata-induced ontology. Combined broad semantic and citation search with precision filtering to surface the highest-signal evidence, driving a second-place finish in a grant-funded evaluation."
+
+      - company: University of Pennsylvania
+        position: "Research Assistant (Advisor: Prof. Mark Yatskar)"
+        start_date: 2025-08
+        highlights:
+          - "**Knowledge Utilization:** Developing a benchmark to probe how models recognize the relevance of knowledge in implicit scenarios, systematically scaling the degree of implicitness."
+          - "**Analogous Reasoning on Molecules via Language:** Built a system that retrieves biomedical experiments as a chemist would, optimizes the evidence, and guides the LM to use it via analogous reasoning. Outperformed SOTA baselines on molecular property prediction by more than 10 points. Under review for *ICLR 2027*; co-1st author."
+          - "**Large-Scale Reinforcement Learning:** Engineered RL systems, contributing to open-source frameworks like Transformers, NeMo, and OpenRLHF."
+
+      - company: University of Pennsylvania
+        position: "Research Assistant (Advisor: Prof. Li Shen)"
+        start_date: 2024-05
+        end_date: 2026-01
+        highlights:
+          - "**Knowledge Acquisition During Pre-training:** Controlled study on knowledge acquisition during pre-training, finding that auxiliary views are crucial for learning. Published in *EMNLP Findings 2026*; 1st author."
+          - "**Knowledge Priors in LLMs:** Developed a framework leveraging LLMs as knowledge priors for feature selection and engineering. Received *AMIA 2025* Distinguished Paper and *ASHG 2024* Reviewer's Choice Abstract; 1st author."
+          - "**Clinical Capabilities and Bias in LLMs:** Built benchmark for hospital triage which entails tacit knowledge rare in internet data. Designed counterfactual evaluation to expose systematic intersectional (sex-race) biases. Presented at *AAAI GenAI4Health Workshop 2025*; Accepted to *IEEE ICHI 2026*; Selected and Published in *Journal of Healthcare Informatics Research*; 1st author."
+          - "**Granular Evaluation of RAG Systems:** Conducted fine-grained error analysis of RAG systems, uncovering failure modes that identified the need for self-aware retrieval. Published in *EMNLP Findings 2024*; co-author."
+
+      - company: Warner Bros. Discovery
+        position: Technical Program Management Intern
+        location: New York, NY
+        start_date: 2023-06
+        end_date: 2023-08
+        highlights:
+          - Led the design of a key internal microservice in Max's infrastructure.
+          - Automated monitoring, collecting scattered metrics into a single interface.
+          - Implemented documentation automation to reduce engineering overhead.
+
+      - company: Coscove
+        position: Product and Data Analytics Intern
+        location: Remote
+        start_date: 2022-05
+        end_date: 2022-08
+        highlights:
+          - Increased user engagement and re-branded the platform by engineering a new web application with self-taught React.js.
+          - Researched data-driven customer acquisition strategies across diverse funnels.
+
+      - company: Pocket Promise
+        position: Software Engineering Intern
+        location: Philadelphia, PA
+        start_date: 2020-09
+        end_date: 2020-11
+        highlights:
+          - Designed a full-stack platform with Django to facilitate transparent relationships between charities and donors.
+
+    Education:
+      - institution: School of Engineering and Applied Science, University of Pennsylvania
+        area: Data Science, Summa Cum Laude
+        studyType: M.S.E.
+        start_date: 2024
+        end_date: 2025
+
+      - institution: School of Engineering and Applied Science, University of Pennsylvania
+        area: Networked and Social Systems, Summa Cum Laude
+        studyType: B.S.E.
+        start_date: 2020
+        end_date: 2024
+        highlights:
+          - "Minors: Mathematics, Engineering Entrepreneurship"
+
+    Awards:
+      - title: SEAS Master's Award for Outstanding Research
+        date: 2025-05-01
+        awarder: School of Engineering and Applied Science, University of Pennsylvania
+
+      - title: Distinguished Paper Award
+        date: 2025-03-01
+        awarder: AMIA Informatics Summit 2025
+        summary: Marco Ramoni Distinguished Paper Award for Translational Bioinformatics.
+
+      - title: Reviewer's Choice Abstract
+        date: 2024-10-01
+        awarder: ASHG Annual Meeting 2024
+        summary: Top 10% of 5000+ accepted posters.
+
+      - title: Best Overall Project
+        date: 2024-05-01
+        awarder: Senior Design, University of Pennsylvania
+        summary: 200+ students in Computer and Information Science, School of Engineering and Applied Science.
+
+    Teaching:
+      - bullet: "**Teaching Assistant**, CIS 1050 Computational Data Exploration, Computer and Information Science, University of Pennsylvania (Spring 2024)"
+      - bullet: "**Teaching Assistant**, CIS 1600 Mathematical Foundations of Computer Science, Computer and Information Science, University of Pennsylvania (Fall 2021 – Spring 2022)"

@@ -1,0 +1,13 @@
+# Venue abbreviations used by the `abbr` field in _bibliography/papers.bib.
+"EMNLP Findings":
+  url: https://2024.emnlp.org/
+  color: "#00369f"
+"AMIA":
+  url: https://amia.org/
+  color: "#1d7a8c"
+"AAAI Workshop":
+  url: https://aaai.org/
+  color: "#b509ac"
+"JHIR":
+  url: https://link.springer.com/journal/41666
+  color: "#b0562a"

@@ -1,0 +1,7 @@
+# Co-author homepages, keyed by lower-cased last name without accents.
+# Matching authors in _bibliography/papers.bib are linked automatically. Example:
+#
+# "shen":
+#   - firstname: ["Li", "L."]
+#     url: https://example.edu/~lishen
+{}
