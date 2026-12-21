@@ -32,7 +32,7 @@ Experts are increasingly using language models for high-impact applications incl
 
 #### How can we evaluate knowledge utilization?
 
-Knowledge evaluations are usually model output-oriented, conflating core processes involved in utilizing knowledge such as _recall, integrative reasoning, and synthesis_. Transparency about when they fail would guide how practitioners interact with the model and developers train it, motivating me to evaluate process-first:
+Knowledge evaluations are usually model output-oriented, conflating core processes involved in utilizing knowledge such as _recall, integrative reasoning, and synthesis_. Transparency about when models fail would guide how practitioners interact with the model and developers train it, motivating me to evaluate process-first:
 
 - **Can LMs recall a fact when context hints at its relevance?** Recall is the first step in using knowledge, but it's not often clear what to recall in real work. I want to benchmark recall in realistic scenarios, where _relevance is implicit_.
 - **Do LMs know how knowledge interrelates?** These relations are core to integrative reasoning, where the model contextualizes and combines knowledge. Does a model with a better grasp of a field search that field's literature better, or perform better on QA for that field?
